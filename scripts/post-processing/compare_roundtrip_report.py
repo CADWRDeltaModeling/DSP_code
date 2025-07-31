@@ -5,7 +5,6 @@ import datetime as dt
 
 from vtools.functions.interpolate import rhistinterp
 from vtools.functions.read_dss import read_dss
-from vtools.functions.unit_conversions import ec_psu_25c
 from vtools.data.vtime import months
 
 import matplotlib.pyplot as plt
@@ -322,16 +321,16 @@ if __name__ == "__main__":
                 altname = altname_dict[alternative]
                 ann_suffix = ann_suffix_dict[alternative]
                 schism_df, calsim_df = alt_data[alternative]
-                std_df = ec_psu_25c(calsim_df[f"{var}_std"]) if plt_std else None
-                cs_df = ec_psu_25c(calsim_df[var].copy())
-                sch_df = ec_psu_25c(schism_df[var].copy())
+                std_df = calsim_df[f"{var}_std"] if plt_std else None
+                cs_df = calsim_df[var].copy()
+                sch_df = schism_df[var].copy()
 
                 ymin, ymax = add_sch_cal_matplotlib(
                     ax,
                     cs_df,
                     sch_df,
                     color_map,
-                    ylabel="Salinity (PSU)",
+                    ylabel="EC (μS/cm)",
                     ann_suffix=ann_suffix,
                     altname=altname,
                     std_df=std_df,
