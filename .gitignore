@@ -33,6 +33,7 @@ scripts/boundary_generation/tide_shift_files/*
 # ignore large files
 *.nc
 scripts/post-processing/**/*.html
+scripts/post-processing/**/*.gr3
 
 # ignore plots
 scripts/post-processing/**/*.png
