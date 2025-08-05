@@ -1,0 +1,3 @@
+rsync -avz tomkovic@10.3.80.41:/scratch/dms/tomkovic/DSP_code/model/schism/roundtrip/slr-base/outputs/{out2d*.nc,zCoord*.nc,salinity*.nc} /scratch/tomkovic/DSP_code/model/schism/roundtrip/slr-base/outputs
+
+rsync -avz tomkovic@10.3.80.41:/scratch/dms/tomkovic/DSP_code/model/schism/roundtrip/slr-slr/outputs/{out2d*.nc,zCoord*.nc,salinity*.nc} /scratch/tomkovic/DSP_code/model/schism/roundtrip/slr-slr/outputs
